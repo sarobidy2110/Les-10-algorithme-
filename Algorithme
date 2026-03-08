@@ -1,0 +1,243 @@
+Algorithme 1:
+
+Comment:*Send a message*
+
+Variable:*Hello:Character*
+
+Beginning:
+                   DISPLAY:"Hello"
+
+                   READ:(Hello)
+
+End
+
+
+Alogrithme 2:
+
+Comment:*Calculate the produit of 3 numbers*
+
+Variable:      A:integar
+
+               B:integar 
+
+               C:integar
+
+
+
+Beginnig:
+
+                 DISPLAY: "Input the value of A"
+
+                 READ (A) 
+
+                 DISPLAY:"Input the value of B"
+
+                 READ (B)
+
+                 DISPLAY:"Input the value of C"
+
+                 READ (C)
+
+                 D <-- A×B×C
+
+                 DISPLAY: "Value of D" 
+
+End
+
+
+Algorithme 3 :
+
+Comment:*Convert hours to second*
+
+Variable:        H:integar
+
+                 S:integar
+
+Beginning:
+                   DISPLAY:"Input the value of H"
+
+                   READ:(H)
+
+                   S<-- H×3600
+
+                    DISPLAY:"Value of V"
+
+End 
+
+
+
+Algorithme 4 :
+
+Comment:*Find the Area of a square*
+
+Variable:        C: real
+
+                 S:real
+
+Beginning :
+                   DISPLAY:"Input the value of C"
+
+                   READ (C)
+
+                   S<--C×C
+
+                   DISPLAY : " Value of S"
+
+End
+
+
+Algorithme 5 :
+
+Comment: *Calculate the perimeter of a rectangle*
+
+Variable:        L:integar
+
+                 l:integar
+
+Beginning :
+                   DISPLAY: "Input the value of L"
+
+                   READ (L) 
+
+                   DISPLAY:"Input the value of l"
+
+                   READ (l)
+
+                   P<-- (L+l)×2
+
+                   DIPLAY:"Value of P" 
+
+End
+
+
+
+Algorithme 6:
+
+Comment: *Calculate the volume of a parallelepiped*
+
+Variable:         L:real
+
+                  l:real
+
+                 H:real
+
+Beginning :
+                    DISPLAY:"Input the value of L"
+
+                    READ (L)
+
+                    DISPALY:"Input the value of l"
+
+                    READ(l)
+
+                    DISPLAY :"Input the value of H"
+
+                    READ (H)
+
+                   V<--L×H×l
+
+                   DISPLAY: "value of V"
+
+End
+
+Algorithme 7 :
+
+Comment:*Calculate your age*
+
+Variable:       This year:integar
+
+                Age:integar
+
+                Year of birth:integar
+
+Beginning :
+                    DISPLAY:"Input the_year_of_birth"
+
+                    READ (the_year_of_birth)
+
+                    DISPLAY:"This_year"
+
+                    READ (This_year)
+
+                    Age<-- This_year - The_year_of_birth
+
+                     DISPLAY:"Age"
+
+End
+
+
+
+Algorithme 8 :
+
+Comment:*Convert Celsius to Fahrenheit*
+
+Variable:       C:real
+
+                F:real
+
+Beginning :
+                  DISPLAY :"Input the value of C"
+
+                   READ (C)
+
+                   F<-- (C×9/5)+32
+
+                    DISPLAY:"Value of F"
+
+End 
+
+
+
+Algorithme 9 :
+
+Comment:*Solve the equation of 1st degree with AX+B=Z*
+
+Variable :       A:real
+
+                  B:real
+
+                  Z:real
+Beginning :
+
+                   DISPLAY :"Input the value of A"
+
+                   READ (A)
+
+                   DISPLAY:"Input the value of B"
+
+                   READ (B)
+
+                   DISPLAY :"Input the value of Z"
+
+                   READ (Z)
+
+                   X<--(Z-B)/A
+
+                   DISPLAY:"Value of X"
+
+End
+
+
+
+Algorithme 10 :
+
+Comment:*Find the half of 2 numbers*
+
+Variable :       A :integar
+
+                  B:integar
+
+Beginning :
+                    DISPLAY: "Input the value of A"
+
+                    READ (A)
+
+                    DISPLAY:"Input the value of B"
+
+                    READ (B)
+
+                    C<-- (A+B)÷2
+
+                    DISPLAY :"Value of C" 
+
+End
